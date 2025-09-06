@@ -1,0 +1,19 @@
+{
+  "name": "beginner",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.7",
+    "minimist": "^1.2.8",
+    "nodemon": "^3.1.9",
+    "progress": "^2.0.3"
+  }
+}

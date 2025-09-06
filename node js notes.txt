@@ -1,0 +1,39 @@
+NodeJS
+Opensource and cross platform JS runtime v
+Single process without creating new thread or every request
+*(Event driven, non-blocking I/O model to handle concurrent request with single thread)
+
+Why popular?
+JS Client+Server
+fast , lightweight + modules
+microservice - cross platform and scalability
+cross platform APIs
+
+Apps using NodeJs
+Streaming platforms like : Amazon, Netflix
+Real time : Chat application
+*microservices & IOT
+MERN - Ecommerce, Payment
+Social Media and Networking : Linkedin, Medium
+Create Restful APIs
+
+Browser vs Nodejs: 
+Both use JS as the programming lang
+Browser : DOM, WebAPI
+Node.js: Modules access to file sys, OS
+
+
+Output:(functions to be used along console) 
+Exist from a node js programatically,: process.exit(1);
+** console.log("I am %s and my age is %d", "mayank",21,"and this is not funny");
+console.count(); - count the number of times, the content was printed inside the ()
+console.resetCount()
+console.clear();
+console.trace();
+console.time();
+console.timeEnd();
+
+
+Doubts :
+    what is 'process' module in js?
+    dotenv ?
